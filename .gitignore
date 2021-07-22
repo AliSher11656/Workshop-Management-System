@@ -1,0 +1,11 @@
+﻿# Build & IDE
+cmake-build-debug/
+CMakeFiles/
+.idea/
+Testing/
+# Binaries & artifacts
+*.exe
+*.pdb
+*.ilk
+# Logs & misc
+*.log
